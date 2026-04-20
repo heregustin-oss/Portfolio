@@ -1,0 +1,107 @@
+
+> rest-express@1.0.0 dev
+> NODE_ENV=development tsx server/index.ts
+
+[1G[0K11:30:34 AM [express] serving on port 5000
+Browserslist: browsers data (caniuse-lite) is 6 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+
+A PostCSS plugin did not pass the `from` option to `postcss.parse`. This may cause imported assets to be incorrectly transformed. If you've recently added a PostCSS plugin that raised this warning, please contact the package author to fix the issue.
+11:30:37 AM [express] GET /api/projects 304 in 56ms :: []
+11:30:37 AM [express] GET /api/articles 304 in 65ms :: []
+11:30:37 AM [express] GET /api/skills 304 in 61ms :: []
+11:30:37 AM [express] GET /api/hero-images 304 in 69ms :: []
+11:30:37 AM [express] GET /api/profile 304 in 105ms
+11:30:37 AM [express] GET /api/education 304 in 62ms :: []
+11:30:37 AM [express] GET /api/experience 304 in 7ms :: []
+11:30:42 AM [express] GET /api/hero-images 304 in 3ms :: []
+11:30:42 AM [express] GET /api/skills 304 in 4ms :: []
+11:30:42 AM [express] GET /api/articles 304 in 4ms :: []
+11:30:42 AM [express] GET /api/profile 304 in 4ms
+11:30:42 AM [express] GET /api/projects 304 in 3ms :: []
+11:30:42 AM [express] GET /api/experience 304 in 3ms :: []
+11:30:42 AM [express] GET /api/education 304 in 3ms :: []
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m11:31:31 AM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx?v=kvbU2jjWJ_zF8GIZTaOb_, /src/index.css?v=kvbU2jjWJ_zF8GIZTaOb_[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m11:31:37 AM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Navigation.tsx, /src/index.css?v=kvbU2jjWJ_zF8GIZTaOb_[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m11:31:42 AM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Navigation.tsx, /src/index.css?v=kvbU2jjWJ_zF8GIZTaOb_[22m [33m(x2)[39m

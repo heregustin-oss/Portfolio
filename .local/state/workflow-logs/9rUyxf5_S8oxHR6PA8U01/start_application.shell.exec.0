@@ -1,0 +1,129 @@
+
+> rest-express@1.0.0 dev
+> NODE_ENV=development tsx server/index.ts
+
+[1G[0KRe-optimizing dependencies because lockfile has changed
+11:26:26 AM [express] serving on port 5000
+Browserslist: browsers data (caniuse-lite) is 6 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+
+A PostCSS plugin did not pass the `from` option to `postcss.parse`. This may cause imported assets to be incorrectly transformed. If you've recently added a PostCSS plugin that raised this warning, please contact the package author to fix the issue.
+11:26:39 AM [express] GET /api/profile 200 in 62ms
+11:26:39 AM [express] GET /api/skills 200 in 31ms :: []
+11:26:39 AM [express] GET /api/hero-images 200 in 43ms :: []
+11:26:39 AM [express] GET /api/projects 200 in 35ms :: []
+11:26:39 AM [express] GET /api/articles 200 in 48ms :: []
+11:26:39 AM [express] GET /api/education 200 in 4ms :: []
+11:26:39 AM [express] GET /api/experience 200 in 3ms :: []
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m11:28:15 AM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Admin.tsx, /src/index.css?v=-qb_eyQALGs_bUi8fj7FG[22m
+[2m11:28:17 AM[22m [36m[1m[vite][22m[39m [32m✨ new dependencies optimized: [33m@radix-ui/react-separator[32m[39m
+[2m11:28:17 AM[22m [36m[1m[vite][22m[39m [32m✨ optimized dependencies changed. reloading[39m
+11:28:30 AM [express] GET /api/profile 304 in 22ms
+11:28:30 AM [express] GET /api/hero-images 304 in 28ms :: []
+11:28:30 AM [express] GET /api/articles 304 in 23ms :: []
+11:28:31 AM [express] GET /api/skills 304 in 2ms :: []
+11:28:31 AM [express] GET /api/projects 304 in 5ms :: []
+11:28:31 AM [express] GET /api/education 304 in 3ms :: []
+11:28:31 AM [express] GET /api/experience 304 in 3ms :: []
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m11:28:40 AM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Home.tsx, /src/index.css?v=-qb_eyQALGs_bUi8fj7FG[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m11:28:41 AM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Home.tsx, /src/index.css?v=-qb_eyQALGs_bUi8fj7FG[22m [33m(x2)[39m

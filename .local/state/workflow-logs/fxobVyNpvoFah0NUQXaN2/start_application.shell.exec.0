@@ -1,0 +1,127 @@
+
+> rest-express@1.0.0 dev
+> NODE_ENV=development tsx server/index.ts
+
+[1G[0K11:39:48 AM [express] serving on port 5000
+Browserslist: browsers data (caniuse-lite) is 6 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+
+A PostCSS plugin did not pass the `from` option to `postcss.parse`. This may cause imported assets to be incorrectly transformed. If you've recently added a PostCSS plugin that raised this warning, please contact the package author to fix the issue.
+11:39:51 AM [express] GET /api/profile 304 in 85ms
+11:39:51 AM [express] GET /api/skills 304 in 66ms :: []
+11:39:51 AM [express] GET /api/experience 304 in 14ms :: []
+11:39:51 AM [express] GET /api/hero-images 304 in 73ms :: []
+11:39:51 AM [express] GET /api/articles 304 in 72ms :: []
+11:39:51 AM [express] GET /api/education 304 in 76ms :: []
+11:39:51 AM [express] GET /api/projects 304 in 85ms :: []
+11:39:56 AM [express] GET /api/profile 304 in 4ms
+11:39:56 AM [express] GET /api/hero-images 304 in 3ms :: []
+11:39:56 AM [express] GET /api/articles 304 in 3ms :: []
+11:39:56 AM [express] GET /api/skills 304 in 3ms :: []
+11:39:56 AM [express] GET /api/projects 304 in 3ms :: []
+11:39:56 AM [express] GET /api/experience 304 in 4ms :: []
+11:39:56 AM [express] GET /api/education 304 in 3ms :: []
+11:42:30 AM [express] GET /api/education 304 in 49ms :: []
+11:42:30 AM [express] GET /api/hero-images 304 in 47ms :: []
+11:42:30 AM [express] GET /api/profile 304 in 46ms
+11:42:30 AM [express] GET /api/projects 304 in 49ms :: []
+11:42:30 AM [express] GET /api/articles 304 in 45ms :: []
+11:42:30 AM [express] GET /api/skills 304 in 54ms :: []
+11:42:30 AM [express] GET /api/experience 304 in 4ms :: []
+11:42:38 AM [express] GET /api/hero-images 304 in 4ms :: []
+11:42:38 AM [express] GET /api/profile 304 in 4ms
+11:42:38 AM [express] GET /api/skills 304 in 2ms :: []
+11:42:38 AM [express] GET /api/articles 304 in 5ms :: []
+11:42:38 AM [express] GET /api/projects 304 in 7ms :: []
+11:42:38 AM [express] GET /api/experience 304 in 4ms :: []
+11:42:38 AM [express] GET /api/education 304 in 3ms :: []
+11:43:54 AM [express] POST /api/auth/login 401 in 1ms :: {"message":"Invalid password"}
+11:43:59 AM [express] POST /api/auth/login 401 in 1ms :: {"message":"Invalid password"}
+11:44:11 AM [express] POST /api/auth/login 200 in 0ms :: {"token":"admin123","success":true}
+11:44:12 AM [express] GET /api/profile 304 in 17ms
+11:44:37 AM [express] PUT /api/profile 400 in 20ms :: {"message":"Profile creation requires name, int…
+11:44:53 AM [express] GET /api/hero-images 304 in 15ms :: []
+11:45:03 AM [express] GET /api/experience 304 in 17ms :: []
+11:45:09 AM [express] GET /api/education 304 in 3ms :: []
+11:45:16 AM [express] GET /api/articles 304 in 3ms :: []
+11:45:25 AM [express] GET /api/skills 304 in 3ms :: []
+11:46:05 AM [express] GET /api/projects 304 in 17ms :: []
+11:46:25 AM [express] GET /api/profile 304 in 16ms
+11:46:42 AM [express] PUT /api/profile 400 in 18ms :: {"message":"Profile creation requires name, int…
+11:46:54 AM [express] PUT /api/profile 200 in 330ms :: {"id":"69c88ffe-6e5d-45aa-9518-550d1829361c","…
+11:46:54 AM [express] GET /api/profile 200 in 3ms :: {"id":"69c88ffe-6e5d-45aa-9518-550d1829361c","na…
+11:47:05 AM [express] GET /api/profile 304 in 15ms :: {"id":"69c88ffe-6e5d-45aa-9518-550d1829361c","n…
+11:47:07 AM [express] GET /api/articles 304 in 18ms :: []
+11:47:07 AM [express] GET /api/skills 304 in 20ms :: []
+11:47:07 AM [express] GET /api/hero-images 304 in 48ms :: []
+11:47:07 AM [express] GET /api/projects 304 in 46ms :: []
+11:47:07 AM [express] GET /api/education 304 in 34ms :: []
+11:47:07 AM [express] GET /api/experience 304 in 48ms :: []
+11:48:34 AM [express] PUT /api/profile 200 in 138ms :: {"id":"69c88ffe-6e5d-45aa-9518-550d1829361c","…
+11:48:34 AM [express] GET /api/profile 200 in 2ms :: {"id":"69c88ffe-6e5d-45aa-9518-550d1829361c","na…
+11:48:37 AM [express] GET /api/hero-images 304 in 3ms :: []
+11:48:54 AM [express] POST /api/hero-images 200 in 1736ms :: [{"id":"ebf8b01b-3270-455f-aad1-9e0b2b82…
+11:48:55 AM [express] GET /api/hero-images 200 in 3ms :: [{"id":"ebf8b01b-3270-455f-aad1-9e0b2b8257e9…
+11:49:19 AM [express] POST /api/hero-images 200 in 271ms :: [{"id":"2479bb7f-f472-40fa-b852-feb3da8b9…
+11:49:19 AM [express] GET /api/hero-images 200 in 3ms :: [{"id":"ebf8b01b-3270-455f-aad1-9e0b2b8257e9…
+11:49:35 AM [express] POST /api/hero-images 200 in 28ms :: [{"id":"070f6a95-6323-43a9-87e3-5eaaed97b6…
+11:49:35 AM [express] GET /api/hero-images 200 in 3ms :: [{"id":"ebf8b01b-3270-455f-aad1-9e0b2b8257e9…
+11:50:12 AM [express] POST /api/hero-images 200 in 23ms :: [{"id":"60a4488b-67b1-4aad-9a9e-1c0f9e5be6…
+11:50:12 AM [express] GET /api/hero-images 200 in 3ms :: [{"id":"ebf8b01b-3270-455f-aad1-9e0b2b8257e9…
+11:50:24 AM [express] GET /api/hero-images 304 in 19ms :: [{"id":"ebf8b01b-3270-455f-aad1-9e0b2b8257e…
+11:50:24 AM [express] GET /api/profile 304 in 19ms :: {"id":"69c88ffe-6e5d-45aa-9518-550d1829361c","n…
+11:50:24 AM [express] GET /api/skills 304 in 4ms :: []
+11:50:24 AM [express] GET /api/articles 304 in 4ms :: []
+11:50:24 AM [express] GET /api/projects 304 in 4ms :: []
+11:50:24 AM [express] GET /api/education 304 in 4ms :: []
+11:50:24 AM [express] GET /api/experience 304 in 2ms :: []
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m11:54:48 AM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css?v=9x0pannNtPbb7AJpUWAdk, /src/pages/Home.tsx[22m
+11:54:56 AM [express] GET /api/profile 200 in 52ms :: {"id":"69c88ffe-6e5d-45aa-9518-550d1829361c","n…
+11:54:56 AM [express] GET /api/hero-images 200 in 50ms :: [{"id":"ebf8b01b-3270-455f-aad1-9e0b2b8257e…
+11:54:56 AM [express] GET /api/experience 200 in 5ms :: []
+11:54:56 AM [express] GET /api/skills 200 in 68ms :: []
+11:54:56 AM [express] GET /api/projects 200 in 87ms :: []
+11:54:56 AM [express] GET /api/articles 200 in 90ms :: []
+11:54:56 AM [express] GET /api/education 200 in 91ms :: []

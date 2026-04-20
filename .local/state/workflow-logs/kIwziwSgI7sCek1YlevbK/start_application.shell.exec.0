@@ -1,0 +1,203 @@
+
+> rest-express@1.0.0 dev
+> NODE_ENV=development tsx server/index.ts
+
+[1G[0K11:32:18 AM [express] serving on port 5000
+Browserslist: browsers data (caniuse-lite) is 6 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+
+A PostCSS plugin did not pass the `from` option to `postcss.parse`. This may cause imported assets to be incorrectly transformed. If you've recently added a PostCSS plugin that raised this warning, please contact the package author to fix the issue.
+11:32:21 AM [express] GET /api/profile 304 in 112ms
+11:32:21 AM [express] GET /api/articles 304 in 59ms :: []
+11:32:21 AM [express] GET /api/projects 304 in 49ms :: []
+11:32:21 AM [express] GET /api/skills 304 in 56ms :: []
+11:32:21 AM [express] GET /api/experience 304 in 5ms :: []
+11:32:21 AM [express] GET /api/hero-images 304 in 84ms :: []
+11:32:21 AM [express] GET /api/education 304 in 71ms :: []
+11:32:27 AM [express] GET /api/profile 304 in 3ms
+11:32:27 AM [express] GET /api/skills 304 in 3ms :: []
+11:32:27 AM [express] GET /api/hero-images 304 in 3ms :: []
+11:32:27 AM [express] GET /api/projects 304 in 3ms :: []
+11:32:27 AM [express] GET /api/articles 304 in 4ms :: []
+11:32:27 AM [express] GET /api/education 304 in 3ms :: []
+11:32:27 AM [express] GET /api/experience 304 in 3ms :: []
+11:35:05 AM [express] GET /api/profile 200 in 30ms
+11:35:05 AM [express] GET /api/hero-images 200 in 38ms :: []
+11:35:05 AM [express] GET /api/skills 200 in 35ms :: []
+11:35:05 AM [express] GET /api/projects 200 in 43ms :: []
+11:35:05 AM [express] GET /api/articles 200 in 35ms :: []
+11:35:05 AM [express] GET /api/education 200 in 46ms :: []
+11:35:05 AM [express] GET /api/experience 200 in 4ms :: []
+11:35:33 AM [express] GET /api/profile 304 in 20ms
+11:35:33 AM [express] GET /api/hero-images 304 in 25ms :: []
+11:35:33 AM [express] GET /api/articles 304 in 2ms :: []
+11:35:33 AM [express] GET /api/skills 304 in 2ms :: []
+11:35:33 AM [express] GET /api/projects 304 in 3ms :: []
+11:35:34 AM [express] GET /api/education 304 in 3ms :: []
+11:35:34 AM [express] GET /api/experience 304 in 3ms :: []
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m11:36:23 AM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css?v=pEYDfGVIhkkj6y7yk1tUw, /src/pages/Home.tsx[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m11:38:51 AM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Admin.tsx, /src/index.css?v=pEYDfGVIhkkj6y7yk1tUw[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m11:38:57 AM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Footer.tsx, /src/index.css?v=pEYDfGVIhkkj6y7yk1tUw[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m11:39:00 AM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Footer.tsx, /src/index.css?v=pEYDfGVIhkkj6y7yk1tUw[22m [33m(x2)[39m
